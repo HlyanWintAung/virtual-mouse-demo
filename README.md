@@ -1,10 +1,10 @@
-Virtual Mouse with Hand Gestures
+# 🖐️ Virtual Mouse Demo
 
 A real-time virtual mouse system that allows you to control your computer using hand gestures via webcam.
 
 Built using computer vision and hand tracking, this project replaces traditional mouse input with natural gestures.
 
-Features
+## 🚀 Features
 Cursor Movement
 Move your index finger to control the mouse pointer.
 Left Click (Pinch)
@@ -22,7 +22,7 @@ Includes motion smoothing for stable and responsive cursor movement.
 * Uses gesture logic to trigger mouse actions (move, click, scroll)
 
 
-"Tech Stack"
+## 🛠️ Built With
 Python
 OpenCV
 MediaPipe
@@ -41,3 +41,6 @@ Right-click gesture
 Drag and drop
 Gesture indicators (UI feedback)
 Performance optimization
+
+## 🎥 Demo Video
+https://youtu.be/r7lNFKTXe7g
