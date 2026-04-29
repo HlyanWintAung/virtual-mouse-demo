@@ -6,15 +6,15 @@ Built using computer vision and hand tracking, this project replaces traditional
 
 ## 🚀 Features
 Cursor Movement
-Move your index finger to control the mouse pointer.
-Left Click (Pinch)
-Touch your thumb and index finger together to perform a click.
-Scroll Down (Reversed)
-Move two fingers (index + middle) upward to scroll down.
-Scroll Up (Reversed)
-Move three fingers (index + middle + ring) downward to scroll up.
-Smooth Tracking
-Includes motion smoothing for stable and responsive cursor movement.
+    Move your index finger to control the mouse pointer.
+    Left Click (Pinch)
+    Touch your thumb and index finger together to perform a click.
+    Scroll Down (Reversed)
+    Move two fingers (index + middle) upward to scroll down.
+    Scroll Up (Reversed)
+    Move three fingers (index + middle + ring) downward to scroll up.
+    Smooth Tracking
+    Includes motion smoothing for stable and responsive cursor movement.
 "How It Works"
 * Uses MediaPipe to detect 21 hand landmarks in real time
 * Tracks finger positions and gestures
